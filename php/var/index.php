@@ -17,7 +17,7 @@ class TagVar
 }
 
 $tag = new TagVar();
-// WARN.因为@var定义了这个参数类型是string，所以字符串函数strlen产生警告
+// WARN.因为@var定义了这个参数类型是array，所以字符串函数strlen产生警告
 strlen($tag->tags);
 
 // =========================== 第二种定义方法 ================================
